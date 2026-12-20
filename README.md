@@ -82,7 +82,7 @@ Performance metrics include:
 - Advertisement types can be evaluated using clicks, impressions, CTR, PCR, and engagement rate.
 
 ## 📸 Dashboard Preview
-
+https://github.com/omkar658/Meta-Dashboard-Analysis/blob/main/Meta%20Dashboard%20Analysis.png
 
 
 ## 👨‍💻 Project Purpose
